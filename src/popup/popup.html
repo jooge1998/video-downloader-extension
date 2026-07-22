@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SubVid Video Downloader</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1><span>SubVid</span> Downloader</h1>
+          <p>Descarga el video en la calidad disponible</p>
+        </div>
+        <button id="refresh" class="icon-button" title="Volver a detectar">↻</button>
+      </header>
+
+      <section id="status" class="status">
+        Reproduce el video unos segundos para detectar sus streams.
+      </section>
+
+      <section id="streamList" class="stream-list"></section>
+
+      <section id="empty" class="empty" hidden>
+        <strong>No se detectaron videos todavía.</strong>
+        <span>Reproduce el video, cambia de calidad si hace falta y pulsa actualizar.</span>
+      </section>
+
+      <footer>
+        <button id="clear" class="secondary">Limpiar lista</button>
+        <span>MP4 · WEBM · HLS · DASH</span>
+      </footer>
+    </main>
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>
